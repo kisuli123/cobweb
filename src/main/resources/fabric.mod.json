@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "cobweb-through",
+  "version": "${version}",
+  "name": "Cobweb Through",
+  "description": "Lets you place cobwebs through players (the crosshair ignores players while holding a cobweb).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["cobwebthrough.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
